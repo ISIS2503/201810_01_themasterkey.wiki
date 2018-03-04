@@ -1,4 +1,4 @@
-![sd](https://www.dropbox.com/s/6khv32w9lpuhanc/Modelo%20de%20Clases.png?dl=0)Durante la reunión se plantearon 3 puntos:
+Durante la reunión se plantearon 3 puntos:
 
 
 1. Arreglar el modelo conceptual del proyecto
