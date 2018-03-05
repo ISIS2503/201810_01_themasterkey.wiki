@@ -10,18 +10,15 @@ Durante la reunión se plantearon 3 puntos:
 -	Se agregaron las clases de conjunto residencial, central yale, supervisor yale. 
 -	Se modificaron las relaciones y multiplicidades. 
 
-![Diagrama modelo de clases][logo]
-
-[logo]: https://www.dropbox.com/s/6khv32w9lpuhanc/Modelo%20de%20Clases.png?dl=0
-
-##### [1. Modelo Conceptual: Diagrama](https://www.dropbox.com/s/6khv32w9lpuhanc/Modelo%20de%20Clases.png?dl=0)
+##### [Modelo Conceptual: Diagrama](https://www.dropbox.com/s/6khv32w9lpuhanc/Modelo%20de%20Clases.png?dl=0)
 
 
 2.	Casos de uso modificados: 
 -	Se modificaron casos existentes 
 -	Se incluyeron casos para la gestión de las unidades, residencias, hubs, cerraduras y usuarios.
-![](https://www.dropbox.com/s/eftdwctf1p1kdfe/Casos1.png?dl=0)
-![](https://www.dropbox.com/s/6jir40ojczvymvn/Casos%202.png?dl=0)
+##### [Casos parte 1(https://www.dropbox.com/s/eftdwctf1p1kdfe/Casos1.png?dl=0)
+##### [Casos parte 2(https://www.dropbox.com/s/6jir40ojczvymvn/Casos%202.png?dl=0)
+
 
 3.	Diseñar las Uris para los mensajes:
 
