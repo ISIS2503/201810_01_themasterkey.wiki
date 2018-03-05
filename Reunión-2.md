@@ -9,7 +9,8 @@ Durante la reunión se plantearon 3 puntos:
 
 -	Se agregaron las clases de conjunto residencial, central yale, supervisor yale. 
 -	Se modificaron las relaciones y multiplicidades. 
-![](https://www.dropbox.com/s/6khv32w9lpuhanc/Modelo%20de%20Clases.png?dl=0)
+##### [1. Modelo Conceptual: Diagrama](https://www.dropbox.com/s/6khv32w9lpuhanc/Modelo%20de%20Clases.png?dl=0)
+
 
 2.	Casos de uso modificados: 
 -	Se modificaron casos existentes 
